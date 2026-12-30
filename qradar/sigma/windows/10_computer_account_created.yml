@@ -1,9 +1,14 @@
 title: Windows - New Computer Account Created
-id: milli-sec-0010
+id: 3f8a1c2e-9b4d-4e1a-8c7f-1a2b3c4d0010
 status: stable
-logsource: {product: windows, service: security}
+logsource:
+  product: windows
+  service: security
 detection:
-  selection: {EventID: 4741}
+  selection:
+    EventID: 4741
   condition: selection
 level: medium
-tags: [attack.persistence, attack.t1136.002]
+tags:
+  - attack.persistence
+  - attack.t1136.002
