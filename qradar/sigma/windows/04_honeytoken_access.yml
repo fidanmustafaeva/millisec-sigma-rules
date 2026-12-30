@@ -1,0 +1,11 @@
+title: Windows - Honeytoken Account Access Attempt
+id: milli-sec-0004
+status: stable
+logsource: {product: windows, service: security}
+detection:
+  selection:
+    EventID: [4625, 4624, 4768, 4769]
+    TargetUserName: 'sqladmin'
+  condition: selection
+level: critical
+tags: [attack.credential_access, attack.t1078]
