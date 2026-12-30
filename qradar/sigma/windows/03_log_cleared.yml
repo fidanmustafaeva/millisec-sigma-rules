@@ -1,9 +1,14 @@
 title: Windows - Security Audit Log Cleared
-id: milli-sec-0003
+id: 3f8a1c2e-9b4d-4e1a-8c7f-1a2b3c4d0003
 status: stable
-logsource: {product: windows, service: security}
+logsource:
+  product: windows
+  service: security
 detection:
-  selection: {EventID: 1102}
+  selection:
+    EventID: 1102
   condition: selection
 level: critical
-tags: [attack.defense_evasion, attack.t1070.001]
+tags:
+  - attack.defense_evasion
+  - attack.t1070.001
