@@ -1,11 +1,15 @@
 title: Windows - DCSync Directory Replication Rights Used
-id: milli-sec-0009
+id: 3f8a1c2e-9b4d-4e1a-8c7f-1a2b3c4d0009
 status: stable
-logsource: {product: windows, service: security}
+logsource:
+  product: windows
+  service: security
 detection:
   selection:
     EventID: 4662
     Properties|contains: '1131f6aa-9c07-11d1-f79f-00c04fc2dcd2'
   condition: selection
 level: critical
-tags: [attack.credential_access, attack.t1003.006]
+tags:
+  - attack.credential_access
+  - attack.t1003.006
