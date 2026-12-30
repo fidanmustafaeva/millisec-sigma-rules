@@ -1,9 +1,14 @@
 title: Windows - Scheduled Task Created on Server
-id: milli-sec-0008
+id: 3f8a1c2e-9b4d-4e1a-8c7f-1a2b3c4d0008
 status: stable
-logsource: {product: windows, service: security}
+logsource:
+  product: windows
+  service: security
 detection:
-  selection: {EventID: 4698}
+  selection:
+    EventID: 4698
   condition: selection
 level: high
-tags: [attack.persistence, attack.t1053.005]
+tags:
+  - attack.persistence
+  - attack.t1053.005
